@@ -49,7 +49,7 @@ $accessTokenInfo = $client->auth();
 // e.g. "if ($client->getServer()->getInstance()->getToken() == 'current-token') { ... }"
 
 // for instance, for web-based applications you may need to get
-// and safe 'state' in the session to be able to compare it later
+// and save 'state' in the session to be able to compare it later
 // and prevent a CSRF attack
 // "if ($client->getServer()->getInstance()->getState() != 'my-saved-state') { ... }"
 

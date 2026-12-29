@@ -80,7 +80,7 @@ final class Jobs extends ApiClient
     }
 
     /**
-     * Edit existend job
+     * Edit existing job
      *
      * @param   string $key Job key
      * @param   array $params Parameters
@@ -93,7 +93,7 @@ final class Jobs extends ApiClient
     }
 
     /**
-     * Delete existend job
+     * Delete existing job
      *
      * @param   string $key Job key
      * @param   array $params Parameters

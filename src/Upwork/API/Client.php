@@ -83,7 +83,7 @@ class Client
     }
 
     /**
-     * Get request token for web-base apps
+     * Get request token for web-based apps
      *
      * @access  public
      * @return  array
@@ -108,7 +108,7 @@ class Client
         $this->_server->option('mode', ApiConfig::get('mode'));
 
         // setup request tokens for web-based app
-        // they must be already obrained on the first step
+        // they must be already obtained on the first step
         if (ApiConfig::get('mode') === 'web') {
             $aToken   = ApiConfig::get('accessToken');
             if (ApiConfig::get('grantType') != 'client_credentials') {

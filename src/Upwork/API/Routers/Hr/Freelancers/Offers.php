@@ -71,7 +71,7 @@ final class Offers extends ApiClient
      * Run a specific action
      *
      * @param   integer $reference  Offer reference
-     * @param   array   $params     Prameters
+     * @param   array   $params     Parameters
      * @return  object
      */
     public function actions($reference, $params)
