@@ -44,7 +44,7 @@ final class Time extends ApiClient
     }
 
     /**
-     * Generate Time Reports for a Specific Team/Comapny/Agency
+     * Generate Time Reports for a Specific Team/Company/Agency
      *
      * @param   string $company Company ID
      * @param   string $team (Optional) Team ID
